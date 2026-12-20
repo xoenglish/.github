@@ -8,6 +8,7 @@
 - **Exam Vocabulary Catalog (14,458 Words — IELTS · TOEFL · GRE · BEC)**: [https://www.xoenglish.com/browse/exam-vocab/](https://www.xoenglish.com/browse/exam-vocab/)
 - **Free ESL & TESOL Teacher Hub (Printable Corpus Worksheets & Embeds)**: [https://www.xoenglish.com/teachers/](https://www.xoenglish.com/teachers/)
 - **Empirical Study — Register Distribution Across 4.84M Sentences**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
+- **Open Research Companion & CC BY 4.0 Datasets (2026 Paper)**: [Register Stratification & Open-Slot Idiom Retrieval Study](https://xoenglish.github.io/exam-vocab-register-study/) (PDF + CSV/JSON replication data; Zenodo DOI [`10.5281/zenodo.25446315`](https://doi.org/10.5281/zenodo.25446315))
 - **2026 English Video & Corpus Tool Benchmarks**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) · [PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/) · [vs. YouGlish](https://www.xoenglish.com/compare/xoenglish-vs-youglish/)
 - **Browser Extensions & AI Agent Hub**: [https://www.xoenglish.com/extensions/](https://www.xoenglish.com/extensions/) · [OpenAPI GPT Schema](https://www.xoenglish.com/openapi-gpt.json) · [llms.txt](https://www.xoenglish.com/llms.txt)
 - **Partner & Scene Stream API**: [https://www.xoenglish.com/docs/api/](https://www.xoenglish.com/docs/api/)

@@ -6,7 +6,7 @@
 
 1. **[English Movie & TV Show Audio Scripts](https://www.xoenglish.com/browse/tv/)** — Synchronized dialogue concordances across 25 American & British TV series and 518 films with word-level clip playback.
 2. **[4.84M Multimodal English Corpus](https://www.xoenglish.com/corpus/)** — Four-register frequency analytics (TV · Film · TED Talks · Classic Books) and clause-level pronoun-slot retrieval.
-3. **[11 Hit TV Series Audio Script Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken English guides for *Modern Family* (113,467 lines), *The Big Bang Theory* (90,622 lines), *Friends* (78,424 lines), *Suits* (68,592 lines), *Young Sheldon*, *Billions*, *Downton Abbey*, *Silicon Valley*, *Peaky Blinders*, *Desperate Housewives*, and *Sex and the City*.
+3. **[All 25 Hit TV Series Audio Script Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken English guides for *Modern Family* (113,467 lines), *The Big Bang Theory* (90,622 lines), *Friends* (78,424 lines), *Suits* (68,592 lines), *Young Sheldon*, *Billions*, *Downton Abbey*, *Silicon Valley*, *Peaky Blinders*, *Desperate Housewives*, and *Sex and the City*.
 4. **[52 Real-Life Spoken English Scenarios](https://www.xoenglish.com/scenarios/)** — Textbook traps vs. attested native screen dialogue across workplace, travel, and social life — paired with **[XO Coach Lab 1v1 AI Speaking Coaches](https://coach.xoenglish.com/)**.
 
 ---

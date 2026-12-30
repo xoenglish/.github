@@ -1,19 +1,19 @@
-# XO English — 4.84M-Sentence Multi-Register English Corpus & Open Benchmarks
+# XO English — 4.94M-Sentence Multi-Register English Corpus & Open Benchmarks
 
-**Open-access spoken & written English concordance indexing 4,842,274 timestamped sentences across 8,241 works** (25 TV series / 2,552 episodes / 1,416,284 lines; 518 films / 678,035 lines; 6,520 public talks / 1,539,514 lines; 1,178 classic books / 1,116,203 lines).
+**Open-access spoken & written English concordance indexing 4,941,945 timestamped sentences across 8,267 works** (29 TV series / 2,630 episodes; 518 films; 6,523 public talks; 1,197 classic books; 14,458 exam words; 3,678 spoken phrases).
 
 ## Four Core Public-Benefit Learning Pillars (100% Free, Zero Login)
 
-1. **[English Movie & TV Show Audio Scripts](https://www.xoenglish.com/browse/tv/)** — Synchronized dialogue concordances across 25 American & British TV series and 518 films with word-level clip playback.
-2. **[4.84M Multimodal English Corpus](https://www.xoenglish.com/corpus/)** — Four-register frequency analytics (TV · Film · TED Talks · Classic Books) and clause-level pronoun-slot retrieval.
-3. **[All 25 Hit TV Series Audio Script Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken English guides for *Modern Family* (113,467 lines), *The Big Bang Theory* (90,622 lines), *Friends* (78,424 lines), *Suits* (68,592 lines), *Young Sheldon*, *Billions*, *Downton Abbey*, *Silicon Valley*, *Peaky Blinders*, *Desperate Housewives*, and *Sex and the City*.
-4. **[52 Real-Life Spoken English Scenarios](https://www.xoenglish.com/scenarios/)** — Textbook traps vs. attested native screen dialogue across workplace, travel, and social life — paired with **[XO Coach Lab 1v1 AI Speaking Coaches](https://coach.xoenglish.com/)**.
+1. **[500 Spoken English Idioms × 11 Native Languages (5,511 Exact-Window Video Pages)](https://www.xoenglish.com/phrasebook/top-spoken/)** — 5 attributed movie/TV clips per idiom with `win=exact` continuous playback and zero-login 3-segment translations across EN, ZH-Hans, ZH-Hant, JA, KO, ES, FR, DE, PT, RU, and RTL AR ([中文枢纽](https://www.xoenglish.com/zh-hans/phrase/)).
+2. **[4.94M Multimodal English Corpus](https://www.xoenglish.com/corpus/)** — Four-register frequency analytics (TV · Film · TED Talks · Classic Books) and 3ms pronoun-slot retrieval.
+3. **[45-Second Real-Clip Blind Listening Challenge](https://www.xoenglish.com/quiz/)** & **[Hit TV Series Spoken Study Packs](https://www.xoenglish.com/pack/)** (*Modern Family*, *The Big Bang Theory*, *Friends*, *Suits*, *Young Sheldon*, *Billions*, *Downton Abbey*, *Severance*, *The White Lotus*).
+4. **[52 Real-Life Spoken English Scenarios](https://www.xoenglish.com/scenarios/)** — Textbook traps vs. attested native screen dialogue, paired with **[XO Coach Lab 1v1 AI Speaking Coaches](https://coach.xoenglish.com/)**.
 
 ---
 
 ## Academic Research & Open Companion Labs (8 Papers · 17 DOIs · CC BY 4.0)
 
-Author: **Owen Lee** ([ORCID `0009-0003-8638-2870`](https://orcid.org/0009-0003-8638-2870)) · Peer-listed in **MERLOT** · Full Technical Docs on **[Read the Docs (14 Chapters)](https://xoenglish-corpus-docs.readthedocs.io/en/latest/)** · Full Mirror Registry on **[GitHub Pages](https://xoenglish.github.io/open-companion-benchmarks/)**.
+Author: **Owen Lee** ([ORCID `0009-0003-8638-2870`](https://orcid.org/0009-0003-8638-2870)) · Peer-listed in **MERLOT** · Full Technical Docs on **[Read the Docs (18 Chapters)](https://xoenglish-corpus-docs.readthedocs.io/en/latest/)** · Full 11-Language Registry on **[GitHub Pages](https://xoenglish.github.io/open-companion-benchmarks/)**.
 
 - **Interactive Companion Labs & Edge Mirrors**:
   - [Cloudflare Workers TV Scripts Guide](https://xoenglish-tv-scripts.en580-net.workers.dev/) · [Posit Connect Cloud 52 Scenarios Lab](https://01a2acd3-2196-3746-cf55-0443a6967d31.share.connect.posit.cloud/) · [Appwrite TV Dialogue Guide](https://xoenglish-tv-guide.appwrite.network/) · [Railway Syllabus](https://english-tv-movie-scripts-guide-production.up.railway.app/)
@@ -27,5 +27,5 @@ Author: **Owen Lee** ([ORCID `0009-0003-8638-2870`](https://orcid.org/0009-0003-
 ## Open-Source Developer, Container & Browser Ecosystem (MIT)
 
 - **[`xoenglish/xoenglish-mcp`](https://github.com/xoenglish/xoenglish-mcp)** — Zero-dependency MCP Server & AI Agent Skill (`npx -y xoenglish-mcp` · `uvx xoenglish-mcp` · **[Docker Hub `xoenglish/xoenglish-mcp`](https://hub.docker.com/r/xoenglish/xoenglish-mcp)** · Official MCP Registry `io.github.xoenglish/xoenglish-mcp`).
-- **[`xoenglish/xoenglish-chrome-extension`](https://github.com/xoenglish/xoenglish-chrome-extension)** — Official Manifest V3 lookup extension on **[Chrome Web Store](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)** and **[Mozilla Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**.
+- **[`xoenglish/xoenglish-chrome-extension`](https://github.com/xoenglish/xoenglish-chrome-extension)** — Official Manifest V3 lookup extension on **[Chrome Web Store](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)**, **[Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gabgnehljfmogkiknepoidkfenghjepf)**, and **[Mozilla Firefox Add-ons (`v1.2.0` · 11 Locales)](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**.
 - **FLOSS Code Forges**: **[Codeberg (`codeberg.org/xoenglish`)](https://codeberg.org/xoenglish)** · **[Gitea (`gitea.com/54nikita-lab`)](https://gitea.com/54nikita-lab/english-tv-movie-scripts-guide)**.
